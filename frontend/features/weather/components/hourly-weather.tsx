@@ -64,7 +64,7 @@ export const HourlyWeather = ({ data }: HourlyWeatherProps) => {
                         width={36}
                         height={36}
                         className='text-primary'
-                        priority={true}
+                        preload={true}
                       />
                       <div className='flex items-center text-sm'>
                         <Thermometer className='w-4 h-4 mr-1' /> {item.temp}°C
